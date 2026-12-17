@@ -14,7 +14,7 @@ npm install @funnelchat-hq/sdk
 
 ### 1. Create your key
 
-In the Funnelchat panel, go to **Developers** and tap **Create key**, with the permissions of what you will use. Copy it: it is shown only once. Keep it in the `FUNNELCHAT_API_KEY` environment variable, where the client reads it.
+Creating API keys needs the **Plan API** or the **Plan Zero** (the free trial, which you turn on in the panel, in **Developers**). With either one active, go to **Developers** in the Funnelchat panel and tap **Create key**, with the permissions of what you will use. Copy it: it is shown only once. Keep it in the `FUNNELCHAT_API_KEY` environment variable, where the client reads it.
 
 ```ts
 import { Funnelchat } from '@funnelchat-hq/sdk';
