@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1 (2026-12-20)
+
+Documentation only: the README says that creating API keys needs the API plan or Plan Zero (Funnelchat#3899). No changes to types or calls.
+
 ## 0.9.0 (2026-11-27)
 
 Types from the portal spec of 27-11-2026 (portal `5c9ed62`, `v0.7.0-54-g5c9ed62`, sha256 `b98c53bd…`): campaigns and scheduled messages to groups are written with an API key. 260 operations (253 before).
